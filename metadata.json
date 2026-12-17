@@ -1,0 +1,6 @@
+{
+  "name": "facebookoffline",
+  "description": "تطبيق facebookoffline المرتبط بحسابك على فيسبوك لتحميل وحفظ الريلز والبوستات تلقائياً عند الاتصال بالواي فاي ومشاهدتها أوفلاين بدون إنترنت، مع تحكم كامل في حجم التحميل من 100 ميجا حتى 1 جيجا وأكثر.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
